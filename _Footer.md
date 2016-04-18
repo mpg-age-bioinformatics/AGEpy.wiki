@@ -1,1 +1,0 @@
-[b]ermuda [i]nformation [t]riangle

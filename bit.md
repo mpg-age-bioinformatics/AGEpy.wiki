@@ -49,10 +49,10 @@ usage: bit [-h] [-i [INPUT [INPUT ...]]] [-s SUBFOLDER]
            [--stdfolders [STDFOLDERS [STDFOLDERS ...]]] [--adduser] [--gitssh]
            [--config]
 
-bit, [b]ermunda [i]nformation [t]riangle. bit is a git like management tool
-for code and data. It uses git for code versioning and ownCloud for storing
-and exchanging data. It saves storage by avoiding versioning of data while
-logging changes in associated git wikis.
+bit, [b]ermunda [i]nformation [t]riangle. bit is a git-based tool for the 
+management of code and data.for code and data. It uses git for code versioning 
+and ownCloud for storing and exchanging data. It saves storage by avoiding 
+versioning of data while logging changes in associated git wikis.
 
 optional arguments:
   -h, --help            show this help message and exit

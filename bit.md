@@ -28,6 +28,18 @@ data upload logs \           /
 bit -i file.tar.bz2 -m my first upload
 ```
 
+#### Installation
+
+###### pip
+
+If you have pip installed you can get the current pip version over pip:
+
+```bash
+pip install --user AGEpy
+```
+
+Check out the [AGEpy](https://github.com/mpg-age-bioinformatics/AGEpy) page for alternative installations.
+
 #### Options
 
 ```

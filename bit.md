@@ -9,6 +9,9 @@ It is primarly made for multiple users working on the same projects on an HPC cl
 Data is transfered over curl to avoid the risks of mounted drives and the need for ftp access.
 
 Everytime data is uploaded to ownClowd, the upload is registered on the respective wiki on github together with an hyperlink to the respective folder.
+
+###### Concept
+
 ```
                           >links-to-data>
 customer <<<<<<< github ------------------- ownCloud >>>>>>> customer
@@ -20,6 +23,39 @@ customer <<<<<<< github ------------------- ownCloud >>>>>>> customer
                             \         /
                              HPC/local
 ```
+
+###### Structure
+
+**bit** enforces you to keep a clean house. It's based on structured folders and won't work without it.
+
+Model:
+
+```
+/file_system_a
+    |
+    '- data
+        |
+        '- projects
+            |
+            |- Company_A
+            |   |
+            |   |- CA_project_y
+            |   |
+            |   '- CA_project_x
+            |       |
+            |       |- results
+            |       |- models
+            |       |- scripts
+            |       |- tmp
+            |       |- slurm_logs
+            |       '- wiki
+            |
+            '- Company_B
+                |
+                '- CB_project_n
+```
+
+The labels are irrelevant as long as the projects/company_y/project_x structure is kept constant.
 
 #### Example usage
 

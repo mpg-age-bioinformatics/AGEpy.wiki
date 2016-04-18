@@ -76,6 +76,8 @@ pip install --user AGEpy
 
 Check out the [AGEpy](https://github.com/mpg-age-bioinformatics/AGEpy) page for alternate installations.
 
+Once you have **bit** on your path you should run `bit --config` to generate a config file. 
+
 #### Options
 
 ```

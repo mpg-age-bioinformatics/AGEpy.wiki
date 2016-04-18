@@ -1,6 +1,6 @@
 # bit
 
-**The [b]ermuda [i]nformation [t]riangle is a git-like code and data manager.**
+**The [b]ermuda [i]nformation [t]riangle is a git code and git-like data manager.**
 
 It uses git for code versioning and ownCloud for storing and exchanging data. It avoids the costs of data versioning by logging changes in the data storage platform on github. 
 

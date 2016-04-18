@@ -92,3 +92,7 @@ optional arguments:
 #### Dependencies
 
 **[git](https://git-scm.com)**, **[curl](https://curl.haxx.se)**, and our own fork of ownCloud's **[pyocclient](https://github.com/mpg-age-bioinformatics/pyocclient)** which gets installed through the AGEpy package.
+
+#### Code
+
+The source code is stored [here](https://github.com/mpg-age-bioinformatics/AGEpy/blob/master/bin/bit)

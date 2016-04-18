@@ -95,4 +95,4 @@ optional arguments:
 
 #### Code
 
-The source code is kept [here](https://github.com/mpg-age-bioinformatics/AGEpy/blob/master/bin/bit)
+The source code is kept [here](https://github.com/mpg-age-bioinformatics/AGEpy/blob/master/bin/bit).

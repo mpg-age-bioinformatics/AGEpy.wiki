@@ -38,7 +38,7 @@ If you have pip installed you can get the current pip version over pip:
 pip install --user AGEpy
 ```
 
-Check out the [AGEpy](https://github.com/mpg-age-bioinformatics/AGEpy) page for alternative installations.
+Check out the [AGEpy](https://github.com/mpg-age-bioinformatics/AGEpy) page for alternate installations.
 
 #### Options
 

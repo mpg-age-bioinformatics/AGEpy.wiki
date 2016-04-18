@@ -10,15 +10,15 @@ Data is transfered over curl to avoid the risks of mounted drives and the need f
 
 Everytime data is uploaded to ownClowd, the upload is registered on the respective wiki on github together with an hyperlink to the respective folder.
 ```
-                >links-to-data>
-       github ------------------- ownCloud
-             \                   /
-         code \                 / 
-    versioning \      bit      / data upload 
-             &  \             / & download 
-data upload logs \           /
-                  \         /
-                   HPC/local
+                          >links-to-data>
+customer <<<<<<< github ------------------- ownCloud >>>>>>> customer
+                       \                   /
+                   code \                 / 
+              versioning \      bit      / data upload 
+                       &  \             / & download 
+          data upload logs \           /
+                            \         /
+                             HPC/local
 ```
 
 #### Example usage

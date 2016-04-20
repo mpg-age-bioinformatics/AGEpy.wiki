@@ -33,7 +33,7 @@ David query options:
 
 * `-t LIST`: a comma separated list with data bases to perform enrichment on, e.g. `GOTERM_BP_FAT`
 or `KEGG_PATHWAY`
-* `-i ID`: the id format of the gene list, e.g. `ENSEMBL_GENE_ID`.
+* `-i ID`: the id type of the gene list, e.g. `ENSEMBL_GENE_ID`. Check the tables [here](https://david.ncifcrf.gov/content.jsp?file=DAVID_API.html).
 * `-u USER`: the DAVID web API user name (email address), which needs to be registered at
 the [DAVID webservice][david_register] beforehand.
 * `-p P`: maximum p-value to select significant enriched terms

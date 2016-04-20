@@ -25,7 +25,7 @@ The basic syntax is:
 david table.xlsx
 ```
 
-Where `table.xlsx` is a file name to a table, in xls[x], or separated value (e.g. tsv, csv, csv2) value.
+Where `table.xlsx` is a file name to a table, in xls[x], or separated value (e.g. tsv, csv, csv2) format.
 If you provide multiple files, they all must be of the same type and the input options (e.g. delimiter,
 sheet name, column index, see below) are similar for each file.
 
@@ -34,7 +34,8 @@ David query options:
 * `-t LIST`: a comma separated list with data bases to perform enrichment on, e.g. `GOTERM_BP_FAT`
 or `KEGG_PATHWAY`
 * `-i ID`: the id format of the gene list, e.g. `ENSEMBL_GENE_ID`.
-* `-u USER`: the DAVID web API user name (email address), which needs to be registered beforehand.
+* `-u USER`: the DAVID web API user name (email address), which needs to be registered at
+the [DAVID webservice][david_register] beforehand.
 * `-p P`: maximum p-value to select significant enriched terms
 * `-n N`: minimum number of genes within a term
 
@@ -60,3 +61,4 @@ Other:
 
 [agepy]: https://github.com/mpg-age-bioinformatics/AGEpy
 [david]: https://david.ncifcrf.gov/
+[david_register]: https://david.ncifcrf.gov/webservice/register.htm

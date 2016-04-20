@@ -4,7 +4,7 @@
 
 It uses git for code versioning and ownCloud for storing and exchanging data. It avoids the costs of data versioning by logging changes in the data storage platform on github. 
 
-It is primarly made for multiple users working on the same projects on an HPC cluster but it can be easely used on local/cloud/non-HPC machines wihtout changes to the code.
+It is primarly made for multiple users working on the same projects on an HPC cluster but it can be easely used on local/cloud/non-HPC machines without changes to the code.
 
 Data is transfered over curl to avoid the risks of mounted drives and the need for ftp access.
 

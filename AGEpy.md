@@ -1,3 +1,4 @@
+```bash
 Help on module AGEpy.AGEpy in AGEpy:
 
 NAME
@@ -466,5 +467,5 @@ DATA
     david_categories = ['GOTERM_BP_FAT', 'GOTERM_CC_FAT', 'GOTERM_MF_FAT',...
     david_fields = ['categoryName', 'termName', 'listHits', 'percent', 'ea...
     rbiomart_host = 'www.ensembl.org'
-
+```
 

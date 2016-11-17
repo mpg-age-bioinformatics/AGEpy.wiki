@@ -131,6 +131,8 @@ optional arguments:
 
 **[git](https://git-scm.com)**, **[curl](https://curl.haxx.se)**, and our own fork of ownCloud's **[pyocclient](https://github.com/mpg-age-bioinformatics/pyocclient)** which gets installed through the AGEpy package.
 
+If you wish to use the *sync* options you will also need **[rsync](https://rsync.samba.org)** and **[sshpass](https://sourceforge.net/projects/sshpass/)** 
+
 #### Code
 
 The source code is kept [here](https://github.com/mpg-age-bioinformatics/AGEpy/blob/master/bin/bit).

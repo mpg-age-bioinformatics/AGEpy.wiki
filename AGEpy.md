@@ -73,7 +73,7 @@ FUNCTIONS
         :returns: a Pandas dataframe
     
     GetTransPosition(df, field, dic, refCol='transcript_id')
-        Maps a genome position to transcript positon"
+        Maps a genome position to transcript positon
         
         :param df: a Pandas dataframe
         :param field: the head of the column containing the genomic position

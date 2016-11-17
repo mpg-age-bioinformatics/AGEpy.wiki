@@ -4,9 +4,6 @@ Help on module AGEpy.AGEpy in AGEpy:
 NAME
     AGEpy.AGEpy - Bioinformatics tools developed at the Max Planck Institute for Biology of Ageing
 
-FILE
-    /draco/u/jboucas/home/AGEpy/AGEpy/AGEpy.py
-
 FUNCTIONS
     CellPlot(df, output_file=None, gene_expression='log2FC', figure_title='CellPlot', pvalCol='elimFisher', lowerLimit=None, upperLimit=None, colorBarType='Spectral')
         Python implementation of the CellPlot from the CellPlot package for R.

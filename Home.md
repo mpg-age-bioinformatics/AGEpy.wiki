@@ -2,7 +2,6 @@ Welcome to the AGEpy wiki!
 
 **AGEpy** package information can be found [here](AGEpy.md).
 
-[**[bit]** documentation](bit.md).
+[**[bit]** documentation](https://github.com/mpg-age-bioinformatics/AGEpy/wiki/bit).
 
-[**david** documentation](david.md).
-
+[**david** documentation](https://github.com/mpg-age-bioinformatics/AGEpy/wiki/david).

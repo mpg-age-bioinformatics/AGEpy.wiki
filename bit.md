@@ -20,8 +20,8 @@ customer <<<<<<< github ------------------- ownCloud >>>>>>> customer
               versioning \      bit      / data upload 
                        &  \             / & download 
           data upload logs \           /
-                            \         /
-                             HPC/local
+                            \         /           rsync
+                             HPC/local ------------------------HPC2/local2
 ```
 
 ###### Structure
@@ -84,13 +84,14 @@ Once you have **bit** on your path you should run `bit --config` to generate a c
 usage: bit [-h] [-i [INPUT [INPUT ...]]] [-s SUBFOLDER]
            [-m [MESSAGE [MESSAGE ...]]] [-d PICK_A_DATE] [-c] [-g]
            [-t DAYS_TO_SHARE] [--scripts] [--start START]
-           [--stdfolders [STDFOLDERS [STDFOLDERS ...]]] [--adduser] [--gitssh]
-           [--config]
+           [--stdfolders [STDFOLDERS [STDFOLDERS ...]]] [--adduser]
+           [--sync [SYNC [SYNC ...]]] [--sync_to SYNC_TO]
+           [--sync_from SYNC_FROM] [--forceRemote] [--gitssh] [--config]
 
-bit, [b]ermunda [i]nformation [t]riangle. bit is a git-based tool for the 
-management of code and data. It uses git for code versioning and ownCloud 
-for storing and exchanging data. It saves storage by avoiding versioning 
-of data while logging changes in associated git wikis.
+bit, [b]ermunda [i]nformation [t]riangle. bit is a git-based tool for the
+management of code and data. It uses git for code versioning and ownCloud for
+storing and exchanging data. It saves storage by avoiding versioning of data
+while logging changes in associated git wikis.
 
 optional arguments:
   -h, --help            show this help message and exit
@@ -122,8 +123,19 @@ optional arguments:
                         ['tmp', 'slurm_logs'])
   --adduser             Add a user to a project creating his scripts.user and
                         wiki.user folder (default: False)
+  --sync [SYNC [SYNC ...]]
+                        Files or folders to syncronize with remote server
+                        using rsync over ssh. (default: None)
+  --sync_to SYNC_TO     Destination server to sync to in the form:
+                        <user_name>@<server.address> (default: None)
+  --sync_from SYNC_FROM
+                        Destination server to sync from in the form:
+                        <user_name>@<server.address> (default: None)
+  --forceRemote         If syncing from or to a remoter server force the
+                        import of a remote 'bit_config'. (default: False)
   --gitssh              Use your git SSH keys. (default: False)
   --config              Generate a config file. (default: False)
+
 
 ```
 
@@ -131,7 +143,7 @@ optional arguments:
 
 **[git](https://git-scm.com)**, **[curl](https://curl.haxx.se)**, and our own fork of ownCloud's **[pyocclient](https://github.com/mpg-age-bioinformatics/pyocclient)** which gets installed through the AGEpy package.
 
-If you wish to use the *sync* options you will also need **[rsync](https://rsync.samba.org)** and **[sshpass](https://sourceforge.net/projects/sshpass/)** 
+If you wish to use the *sync* options you will also need **[rsync](https://rsync.samba.org)** and **[sshpass](https://sourceforge.net/projects/sshpass/)**.
 
 #### Code
 

@@ -1,6 +1,6 @@
-Developer's wiki!
+#Developer's wiki!
 
-## pypi
+### pypi
 
 Create a with `~/.pypirc` with the following content:
 
@@ -21,7 +21,7 @@ username=<your username>
 password=<your password>
 ```
 
-Make sure you have updated the version number in `setup.py` as well as the pip installation targets in `README.md` as well as in the installation instructions on Read the Docs. 
+Make sure you have updated the version number in `setup.py`. 
 
 Make a [new release](https://github.com/mpg-age-bioinformatics/AGEpy/releases).
 

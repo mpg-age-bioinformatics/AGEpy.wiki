@@ -1,4 +1,4 @@
-#Developer's wiki!
+# Developer's wiki!
 
 ### pypi
 
@@ -32,3 +32,22 @@ python setup.py register -r pypi
 python setup.py sdist upload -r pypi
 ```
 
+Alternative:
+
+```bash
+python setup.py sdist
+twine upload dist/*
+```
+
+## Read the Docs
+
+Edit the respective file in the `docs` folder.
+
+To preview your changes offline:
+
+```bash
+cd AGEpy
+mkdocs build
+cd site 
+jekyll serve
+```

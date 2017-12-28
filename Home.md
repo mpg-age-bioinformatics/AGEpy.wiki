@@ -25,5 +25,10 @@ Make sure you have updated the version number in `setup.py`.
 
 Make a [new release](https://github.com/mpg-age-bioinformatics/AGEpy/releases).
 
+Register and upload to *pypi*:
 
+```bash
+python setup.py register -r pypi
+python setup.py sdist upload -r pypi
+```
 

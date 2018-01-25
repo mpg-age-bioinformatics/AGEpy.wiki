@@ -1,3 +1,7 @@
+# `aDiff` output example
+
+[Download example output here.](https://datashare.mpcdf.mpg.de/s/YLkE2ExZa2ZM7fv)
+
 # Developer's wiki!
 
 ### pypi
